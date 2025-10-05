@@ -25,7 +25,8 @@ git checkout develop             # Ir para develop
 2. Criar Pull Request para `develop` no GitHub.
 3. Revisão e merge no site (automático ou manual).
 
-# Garantir que a feature está atualizada
+Garantir que a feature está atualizada
+```bash
 git checkout feature/<seu-nome>
 git pull origin feature/<seu-nome>
 
@@ -38,7 +39,7 @@ git pull origin feature/<seu-nome>
 # Após merge no GitHub, atualizar develop local
 git checkout develop
 git pull origin develop
-
+```
 
 ## 4. Apagar branch feature após merge
 ```bash
