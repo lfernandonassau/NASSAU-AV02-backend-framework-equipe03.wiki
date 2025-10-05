@@ -1,9 +1,9 @@
 ## 1. Inicialização da feature (executar 1 vez)
 ```bash
-git checkout develop           # Ir para develop
- git pull origin develop        # Atualizar localmente
- git checkout -b feature/<seu-nome>  # Criar branch da feature
- git push -u origin feature/<seu-nome>  # Subir para remoto
+git checkout develop           
+git pull origin develop        
+git checkout -b feature/<seu-nome>
+git push -u origin feature/<seu-nome>
 ```
 
 ## 2. Rotina diária ao programar (atualizar e commitar)
