@@ -1,5 +1,3 @@
-# Fluxo Git - Equipe
-
 ## 1. Inicialização da feature (executar 1 vez)
 ```bash
 git checkout develop           # Ir para develop
