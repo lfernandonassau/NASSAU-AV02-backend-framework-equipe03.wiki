@@ -1,5 +1,6 @@
 # Divisão de Tarefas Simplificada com Dependências
 
+Acesse o Flow da Aplicação: https://www.mermaidchart.com/d/2cd57490-92d8-45cb-abdc-91985af3e84e
 | Membro   | O que fazer                                                                                                                                                                                                                 | Pastas                         | Interação / Dependência                                                                   |
 | -------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------ | ----------------------------------------------------------------------------------------- |
 | CT       | Configurar servidor, middlewares e tratamento de erros. Garantir que o servidor rode corretamente.                                                                                                                          | index.js, middlewares/, utils/ | Todos dependem do servidor funcionando antes de criar rotas ou controllers.               |
